@@ -42,6 +42,9 @@ INSTALLED_APPS = [
     'accounts',
     'quiz',
     'attempts',
+
+    'rest_framework',
+    'rest_framework.authtoken',
 ]
 
 
